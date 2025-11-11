@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+
+html {
+    font-size: 16px; 
+    transition: font-size 0.3s ease; 
+}
+
+
+
+#cart-icon {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#cart-icon:hover {
+    color: #555;
+}
+
+#cart-count {
+    font-size: 0.7rem;
+    padding: 0.35em 0.65em;
+    transform: translate(50%, -50%);
+    border: 2px solid white;
+}
+
+.hero {
+    background-image: url('img/Gemini_Generated_Image_u3ndi1u3ndi1u3nd.png');
+    background-size: cover;
+    background-position: center 30%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+    height: 80vh;
+    min-height: 450px;
+    position: relative;
+    padding: 0;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 10;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.product-header {
+    border-bottom: 2px solid #343a40;
+    padding-bottom: 10px;
+}
+
+.produto {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.produto .card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.produto .card-title {
+    font-weight: 600;
+}
+
+.produto .price {
+    font-size: 1.2rem;
+    color: #343a40;
+    font-weight: 700;
+}
+
+footer {
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+footer a {
+    color: #cccccc;
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 992px) {
+    .hero {
+        text-align: center;
+        height: 50vh;
+        min-height: 350px;
+    }
+    .hero .col-lg-5 {
+        margin: auto;
+    }
+}
+
+.modal-footer button {
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.modal-footer button:hover {
+    background-color: #555 !important;
+    border-color: #555 !important;
+}
+
+@media (max-width: 992px) {
+    .hero {
+        background-position: center 40%;
+        height: 65vh;
+        min-height: 380px;
+        background-attachment: scroll;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        background-position: center 50%;
+        height: 55vh;
+        min-height: 350px;
+    }
+}
+
+
+
+.dark-mode {
+    background-color: #121212 !important;
+    color: #e0e0e0 !important; 
+}
+
+
+.dark-mode .bg-white,
+.dark-mode .offcanvas,
+.dark-mode .modal-content,
+.dark-mode .card,
+.dark-mode .form-control,
+.dark-mode .form-select,
+.dark-mode .dropdown-menu {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-color: #333 !important;
+}
+
+.dark-mode .text-dark,
+.dark-mode .dropdown-item,
+.dark-mode .nav-link,
+.dark-mode .modal-title,
+.dark-mode .card-title,
+.dark-mode .price,
+.dark-mode .text-muted {
+    color: #e0e0e0 !important;
+}
+
+.dark-mode .border-bottom,
+.dark-mode .border-top,
+.dark-mode .list-group-item {
+    border-color: #333 !important;
+}
+
+.dark-mode .produto {
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark-mode .produto:hover {
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1) !important;
+}
+
+
+.dark-mode .btn-outline-dark {
+    color: #e0e0e0 !important;
+    border-color: #e0e0e0 !important;
+}
+
+.dark-mode .btn-outline-dark:hover {
+    background-color: #e0e0e0 !important;
+    color: #1e1e1e !important;
+}
+
+
+.dark-mode .modal-footer .btn-success {
+    background-color: #4a4a4a !important; 
+    border-color: #4a4a4a !important;
+    color: #e0e0e0 !important;
+}
+
+.dark-mode .modal-footer .btn-success:hover {
+    background-color: #555 !important;
+    border-color: #555 !important;
+}
+
+
+#custom-message-box {
+    transition: opacity 0.5s ease-in-out;
+}
